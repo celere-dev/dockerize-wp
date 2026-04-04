@@ -29,6 +29,7 @@ services:
 
   wordpress:
     image: ${WORDPRESS_IMAGE_TAG}
+    user: "1001:1001"
     ports:
       - "80:8080"
       - "443:8443"
